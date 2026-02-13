@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarah Mitchell | Frontend Developer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg" aria-hidden="true">
+        <div class="bg-blob bg-blob-1"></div>
+        <div class="bg-blob bg-blob-2"></div>
+        <div class="bg-blob bg-blob-3"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <a href="#" class="logo">Sarah Mitchell</a>
+            <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="theme-toggle" class="theme-toggle">🌙 Dark</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <h1>Hi, I'm <span id="typing-name" class="typing-text"></span></h1>
+            <p>Frontend Developer specializing in building beautiful, responsive web experiences that users love.</p>
+            <a href="#contact" class="cta-button">Let's Work Together</a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about fade-in">
+            <h2>About Me</h2>
+            <article>
+                <p>
+                    I'm a frontend developer based in San Francisco with 4+ years of experience 
+                    crafting pixel-perfect, accessible websites. I graduated from UC Berkeley 
+                    with a degree in Computer Science and have since worked with startups and 
+                    established companies to bring their digital visions to life.
+                </p>
+                <p>
+                    My passion lies in the intersection of design and code—transforming creative 
+                    concepts into seamless user experiences. I believe great websites should be 
+                    fast, accessible, and delightful to use on any device.
+                </p>
+                <p>
+                    When I'm not coding, you'll find me hiking Bay Area trails, experimenting 
+                    with new recipes, or contributing to open-source projects.
+                </p>
+            </article>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills fade-in">
+            <h2>My Skills</h2>
+            <ul class="skills-list">
+                <li class="skill-item">
+                    <div class="skill-header">
+                        <h3>HTML5 & CSS3</h3>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <p class="skill-description">Semantic markup, Flexbox, Grid, animations, and responsive design</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="95"></div>
+                    </div>
+                </li>
+                <li class="skill-item">
+                    <div class="skill-header">
+                        <h3>JavaScript & TypeScript</h3>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <p class="skill-description">ES6+, DOM manipulation, async programming, and type-safe code</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="90"></div>
+                    </div>
+                </li>
+                <li class="skill-item">
+                    <div class="skill-header">
+                        <h3>React & Next.js</h3>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <p class="skill-description">Component-based architecture, hooks, SSR, and state management</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="85"></div>
+                    </div>
+                </li>
+                <li class="skill-item">
+                    <div class="skill-header">
+                        <h3>Tailwind CSS & Sass</h3>
+                        <span class="skill-percentage">88%</span>
+                    </div>
+                    <p class="skill-description">Utility-first styling, custom design systems, and CSS preprocessing</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="88"></div>
+                    </div>
+                </li>
+                <li class="skill-item">
+                    <div class="skill-header">
+                        <h3>Git & GitHub</h3>
+                        <span class="skill-percentage">92%</span>
+                    </div>
+                    <p class="skill-description">Version control, branching strategies, code reviews, and CI/CD</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="92"></div>
+                    </div>
+                </li>
+                <li class="skill-item">
+                    <div class="skill-header">
+                        <h3>Figma & Design Tools</h3>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <p class="skill-description">Translating designs to code, prototyping, and design collaboration</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="80"></div>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects fade-in">
+            <h2>My Projects</h2>
+            <ul class="projects-list">
+                <li>
+                    <article class="project-card">
+                        <h3>TaskFlow — Project Management App</h3>
+                        <p>
+                            A Kanban-style task management application built with React and 
+                            Firebase. Features drag-and-drop functionality, real-time updates, 
+                            user authentication, and team collaboration tools.
+                        </p>
+                        <footer>
+                            <a href="https://taskflow-demo.vercel.app">Live Demo</a>
+                            <a href="https://github.com/sarahmitchell/taskflow">GitHub</a>
+                        </footer>
+                    </article>
+                </li>
+                <li>
+                    <article class="project-card">
+                        <h3>WeatherWise — Weather Dashboard</h3>
+                        <p>
+                            A responsive weather application using the OpenWeather API. 
+                            Displays current conditions, 7-day forecasts, and interactive 
+                            maps with location-based search and favorites.
+                        </p>
+                        <footer>
+                            <a href="https://weatherwise-app.netlify.app">Live Demo</a>
+                            <a href="https://github.com/sarahmitchell/weatherwise">GitHub</a>
+                        </footer>
+                    </article>
+                </li>
+                <li>
+                    <article class="project-card">
+                        <h3>DevBlog — Technical Blog Platform</h3>
+                        <p>
+                            A full-featured blog platform built with Next.js and MDX. 
+                            Includes syntax highlighting, dark mode, newsletter subscription, 
+                            and optimized SEO with static site generation.
+                        </p>
+                        <footer>
+                            <a href="https://devblog-nextjs.vercel.app">Live Demo</a>
+                            <a href="https://github.com/sarahmitchell/devblog">GitHub</a>
+                        </footer>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact fade-in">
+            <h2>Get In Touch</h2>
+            <p>
+                I'm currently open to freelance opportunities and full-time positions. 
+                Whether you have a project in mind or just want to say hello, I'd love to hear from you!
+            </p>
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Smith" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="john.smith@company.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Project Inquiry">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Hi Sarah, I'd like to discuss a potential project..." required></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+            <address>
+                <p>Email: <a href="mailto:sarah.mitchell@email.com">sarah.mitchell@email.com</a></p>
+                <p>Location: San Francisco, California</p>
+            </address>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <nav class="social-links">
+            <a href="https://linkedin.com/in/sarahmitchell">LinkedIn</a>
+            <a href="https://github.com/sarahmitchell">GitHub</a>
+            <a href="https://twitter.com/sarahcodes">Twitter</a>
+        </nav>
+        <p>&copy; 2026 Sarah Mitchell. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript for dark mode and mobile menu -->
+    <script src="script.js"></script>
+</body>
+</html>
