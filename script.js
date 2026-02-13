@@ -151,7 +151,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Types out the name letter by letter
     
     const typingElement = document.getElementById('typing-name');
-    const textToType = 'Sarah Mitchell';
+    const textToType = 'Gagan KS';
     let charIndex = 0;
     
     function typeText() {
